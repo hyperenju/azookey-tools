@@ -1,0 +1,32 @@
+.DS_Store
+
+# SwiftPM / build artifacts
+/.build/
+/Packages/
+/*.xcodeproj/
+/*.xcworkspace/
+xcuserdata/
+DerivedData/
+*.dSYM/
+*.profraw
+*.profdata
+
+# SwiftPM local configuration
+.swiftpm/configuration/
+.swiftpm/xcode/
+
+# Local secrets / auth
+.netrc
+.env
+.env.*
+
+# Editor/OS noise
+.vscode/
+.idea/
+*.swp
+*~
+
+# LLM / Zenzai model weights (large binaries)
+*.gguf
+*.bin
+*.safetensors
